@@ -32,7 +32,7 @@ class SnippetSearchCommand extends Command {
 	 *
 	 * @var string
 	 */
-	private string $query;
+	private string $search_text;
 
 	/**
 	 * The maximum number of results to return.
@@ -57,7 +57,7 @@ class SnippetSearchCommand extends Command {
 	 * @throws ClientException
 	 */
 	protected function validate() {
-		$this->query = $this->query( 'query', '' );
+		$this->search_text = $this->query( 'query', '' );
 		$this->limit = (int)$this->query( 'limit', 10 );
 
 		$this->user_id = auth_get_current_user_id();
@@ -76,8 +76,8 @@ class SnippetSearchCommand extends Command {
 		$t_snippets = Snippet::load_by_type_user( Snippet::TYPE_STANDARD, $this->user_id, $t_include_global );
 
 		# Include matching snippets up to limit specified
-		# - First start with ones where the query matches the title
-		# - Then include ones where the query matches the content
+		# - First start with ones where the search text matches the title
+		# - Then include ones where the search text matches the content
 		$t_match_types = array( self::MATCH_TYPE_TITLE, self::MATCH_TYPE_CONTENT );
 		foreach( $t_match_types as $t_match ) {
 			foreach( $t_snippets as $t_snippet ) {
@@ -85,7 +85,7 @@ class SnippetSearchCommand extends Command {
 					continue;
 				}
 
-				if( self::match( $t_snippet, $this->query, $t_match ) ) {
+				if( self::match( $t_snippet, $this->search_text, $t_match ) ) {
 					$t_snippets_result[$t_snippet->id] = array(
 						'id'   => $t_snippet->id,
 						'name' => $t_snippet->name,
