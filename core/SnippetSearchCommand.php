@@ -48,6 +48,9 @@ class SnippetSearchCommand extends Command {
 	 */
 	function __construct( array $p_data ) {
 		parent::__construct( $p_data );
+		$this->user_id = auth_get_current_user_id();
+		$this->search_text = $this->query( 'query', '' );
+		$this->limit = (int)$this->query( 'limit', 10 );
 	}
 
 	/**
@@ -57,10 +60,7 @@ class SnippetSearchCommand extends Command {
 	 * @throws ClientException
 	 */
 	protected function validate() {
-		$this->search_text = $this->query( 'query', '' );
-		$this->limit = (int)$this->query( 'limit', 10 );
-
-		$this->user_id = auth_get_current_user_id();
+		# There's nothing to validate, but the method must be implemented as the parent is abstract.
 	}
 
 	/**
