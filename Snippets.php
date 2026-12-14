@@ -119,8 +119,7 @@ class SnippetsPlugin extends MantisPlugin
 	public function menu_account() {
 		$t_return = array();
 
-		if( access_has_global_level( plugin_config_get( "edit_own_threshold" )
-		) ) {
+		if( access_has_global_level( plugin_config_get( "edit_own_threshold" ) ) ) {
 			$t_page = plugin_page( "snippet_list" );
 			$t_label = plugin_lang_get( "list_title" );
 
