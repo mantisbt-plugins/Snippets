@@ -45,6 +45,7 @@ class SnippetSearchCommand extends Command {
 	 * Constructor
 	 *
 	 * @param array $p_data The command data.
+	 * @throws ClientException
 	 */
 	function __construct( array $p_data ) {
 		parent::__construct( $p_data );
@@ -57,7 +58,6 @@ class SnippetSearchCommand extends Command {
 	 * Validate the data.
 	 *
 	 * @return void
-	 * @throws ClientException
 	 */
 	protected function validate() {
 		# There's nothing to validate, but the method must be implemented as the parent is abstract.
@@ -66,6 +66,7 @@ class SnippetSearchCommand extends Command {
 	/**
 	 * Execute the command.
 	 * @return array result
+	 * @throws ClientException
 	 */
 	protected function process() {
 		$t_global_snippets_threshold = plugin_config_get( 'use_global_threshold', null, false, NO_USER );
