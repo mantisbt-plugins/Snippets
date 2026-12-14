@@ -1,7 +1,7 @@
 # Snippets plugin for MantisBT
 
 Copyright (c) 2010 - 2012  Amethyst Reese - https://noswap.com  
-Copyright (c) 2012 - 2021  MantisBT Team - mantisbt-dev@lists.sourceforge.net
+Copyright (c) 2012 - 2026  MantisBT Team - mantisbt-dev@lists.sourceforge.net
 
 Released under the [MIT license](https://opensource.org/licenses/MIT)
 
@@ -15,7 +15,8 @@ Define snippets of text that can be easily pasted into text fields.
 
 ## Requirements
 
-The plugin requires [MantisBT](https://mantisbt.org/) version 2.3 or higher.
+The plugin's latest release requires [MantisBT](https://mantisbt.org/) 
+version 2.29.0 or higher.
 
 If you need compatibility with older releases of MantisBT, please use [legacy
 versions](https://github.com/mantisbt-plugins/snippets/releases) of the plugin, 
@@ -23,6 +24,9 @@ as per table below:
 
 | MantisBT version |                                       Plugin version                                        |
 |:----------------:|:-------------------------------------------------------------------------------------------:|
+|   2.13, < 2.29   |          [2.6.0](https://github.com/mantisbt-plugins/Snippets/releases/tag/v2.6.0)          |
+|   2.3, < 2.13    |          [2.5.0](https://github.com/mantisbt-plugins/Snippets/releases/tag/v2.5.0)          |
+|    2.0, < 2.3    |          [2.2.0](https://github.com/mantisbt-plugins/Snippets/releases/tag/v2.2.0)          |
 |       1.3        | 1.x ([master-1.3.x branch](https://github.com/mantisbt-plugins/snippets/tree/master-1.3.x)) |
 |       1.2        |            [0.6](https://github.com/mantisbt-plugins/snippets/releases/tag/v0.6)            |
 
@@ -174,7 +178,3 @@ or have questions related to use and installation:
 
   - [GitHub issues tracker](https://github.com/mantisbt-plugins/snippets/issues)
   - MantisBT [Gitter chat room](https://matrix.to/#/#mantisbt-plugins:gitter.im)
-  - If you feel lucky you may also want to try the legacy
-    [#mantisbt IRC channel](https://webchat.freenode.net/?channels=%23mantisbt)
-    on Freenode (irc://freenode.net/mantisbt)
-    but since hardly anyone goes there nowadays, you may not get any response.
