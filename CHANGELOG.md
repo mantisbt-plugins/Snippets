@@ -8,7 +8,24 @@ specification.
 
 --------------------------------------------------------------------------------
 
-## [2.6.0] - 2024-06-27
+## [2.7.0] - 2026-06-27
+
+### Changed
+
+- Use new ERROR_PLUGIN_ENTITY_NOT_FOUND error
+  [#83](https://github.com/mantisbt-plugins/snippets/issues/83)
+
+### Removed
+
+- Support for MantisBT < 2.29.0
+
+### Fixed
+
+- SearchSnippetsCommands fatal error on MantisBT 2.29.1 / 2.30.0
+  [#85](https://github.com/mantisbt-plugins/snippets/issues/85)
+
+
+## [2.6.0] - 2026-06-27
 
 ### Added
 
@@ -161,7 +178,6 @@ specification.
 
 ### Changed
 
-- Require MantisBT 2.3 or later
 - Use REST API instead of xmlhttprequest
   [#16](https://github.com/mantisbt-plugins/snippets/issues/16)
 - Replaced simpletip.js library with qTip2
@@ -169,6 +185,7 @@ specification.
 
 ### Removed
 
+- Support for MantisBT < 2.3.0
 - Unused version information from JSON payload
   [#27](https://github.com/mantisbt-plugins/snippets/issues/27)
 
@@ -331,8 +348,9 @@ specification.
 - Initial release
 
 
-[Unreleased]: https://github.com/mantisbt-plugins/snippets/compare/v2.6.0...HEAD
+[Unreleased]: https://github.com/mantisbt-plugins/snippets/compare/v2.7.0...HEAD
 
+[2.7.0]: https://github.com/mantisbt-plugins/snippets/compare/v2.6.0...v2.7.0
 [2.6.0]: https://github.com/mantisbt-plugins/snippets/compare/v2.5.0...v2.6.0
 [2.5.0]: https://github.com/mantisbt-plugins/snippets/compare/v2.4.1...v2.5.0
 [2.4.1]: https://github.com/mantisbt-plugins/snippets/compare/v2.4.0...v2.4.1
